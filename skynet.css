@@ -4,6 +4,7 @@
 
 .pageTitleWithDefaultLogo {
     background-size: 100% !important;
+    width: 12em !important;
 }
 
 .layout-mobile .pageTitleWithDefaultLogo {
